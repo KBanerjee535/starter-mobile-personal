@@ -1,0 +1,3 @@
+const IconPath = {};
+
+export default IconPath;
